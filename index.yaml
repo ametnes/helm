@@ -17,6 +17,24 @@ entries:
     version: 0.1.2
   cloud-agent:
   - apiVersion: v2
+    appVersion: 0.5.4
+    created: "2026-12-06T01:33:06.250273032Z"
+    dependencies:
+    - name: memcached
+      repository: https://charts.bitnami.com/bitnami
+      version: 6.3.4
+    - condition: nfs-server-provisioner.enabled
+      name: nfs-server-provisioner
+      repository: https://kubernetes-sigs.github.io/nfs-ganesha-server-and-external-provisioner
+      version: 1.8.0
+    description: A Helm chart for Ametnes Platform Agent
+    digest: 74c6a97bb4459f5944bf562670936dbcd0e57fae372dea6a82b09959bd68ad68
+    name: cloud-agent
+    type: application
+    urls:
+    - cloud-agent-0.4.8.tgz
+    version: 0.4.8
+  - apiVersion: v2
     appVersion: 0.5.3
     created: "2026-11-17T00:40:09.479528264Z"
     dependencies:
@@ -1538,4 +1556,4 @@ entries:
     urls:
     - https://github.com/ametnes/helm/releases/download/nesis-0.0.1/nesis-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-17T00:40:09.479817489Z"
+generated: "2026-12-06T01:33:06.250439646Z"
