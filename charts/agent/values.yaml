@@ -13,7 +13,7 @@ agent:
   image:
     repository: ametnes/cloud-agent
     pullPolicy: IfNotPresent
-    tag: "0.5.3"
+    tag: "0.5.4"
 
   # imagePullSecrets:
   #   - name: pull-secret
